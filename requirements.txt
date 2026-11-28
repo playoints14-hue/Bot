@@ -1,0 +1,4 @@
+# আপনার ইনস্টল করা python-telegram-bot ভার্সন মিলিয়ে নিন (pip show python-telegram-bot)।
+# CopyTextButton ও বাটন স্টাইলের জন্য সাম্প্রতিক ভার্সন দরকার।
+python-telegram-bot>=21.10
+httpx>=0.27
